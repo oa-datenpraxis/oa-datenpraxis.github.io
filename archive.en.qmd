@@ -6,6 +6,10 @@ title: "Archive"
 
 ### OA Datenpraxis Webinar Series
 
+#### [5 November 2026: Bibliometrie und offene Daten im Kontext der Open-Access-Transformation](events/webinar_20261105.qmd)
+
+#### [3 November 2026: University Rankings Under Scrutiny -- Open Access as a Performance Indicator and Institutional Perspectives from Germany and the Netherlands](events/webinar_20261103.qmd)
+
 #### [15 July 2026: edit-a-thon Materialsammlung für die Gestaltung des institutionellen Publikationskostenmonitorings](events/webinar_20260715.qmd)
 
 #### [11 June 2026: OA Datenpraxis Webinar: Tools zum Monitoring von Publikationskosten in der Open-Access-Transformation](events/webinar_20260611.qmd)
@@ -17,6 +21,10 @@ title: "Archive"
 #### [4 April 2025: Open Metadata for University Rankings illustrated by the Leiden Ranking](events/webinar_20250404.qmd)
 
 #### [28 March 2025: Erfassung von Publikationskosten an wissenschaftlichen Einrichtungen in Deutschland](events/webinar_20250328.qmd)
+
+### PIDfest 26, 27 -- 29 October, 2026, Leiden NL
+
+#### [Presentation: Your contract says ‘Open Access’, but does it say ‘Open Metadata’?](events/pidfest_20261027.qmd)
 
 ### 114. Bibliocon, 19--22 May 2026, Berlin
 
