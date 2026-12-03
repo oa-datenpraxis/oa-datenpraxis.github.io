@@ -22,6 +22,8 @@ website:
         menu:
           - dashboard_uebersicht.qmd
           - notebooks.qmd
+          - text: "Tools zum Umgang mit Publikationskosten"
+            href: publikationskosten_tools.qmd
           - text: "Collection of Materials"
             href: materialsammlung.qmd
           - text: "Rankings"
