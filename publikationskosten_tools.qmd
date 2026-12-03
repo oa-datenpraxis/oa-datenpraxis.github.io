@@ -1,8 +1,5 @@
 ---
 title: "Tools zum Umgang mit Publikationskosten"
-subtitle: "Stand: 28.11.2026"
-toc: true
-toc-depth: 3
 ---
 
 ## Einleitung
