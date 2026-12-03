@@ -1,0 +1,25 @@
+---
+title: "Tools zum Umgang mit Publikationskosten"
+subtitle: "Stand: 28.11.2026"
+toc: true
+toc-depth: 3
+---
+
+## Einleitung
+
+Der vorliegende Text ist im Rahmen des von der Deutschen Forschungsgemeinschaft (DFG) geförderten Projekts „Datenpraxis zur Gestaltung der Open-Access-Transformation – Analyse, Empfehlung, Training & Vernetzung" (OA Datenpraxis, Projektnummer 528466070) entstanden.
+
+Das Projekt unterstützt wissenschaftliche Einrichtungen in Deutschland bei der Gestaltung der Open-Access-Transformation (OA-Transformation) und fördert hierfür Prozesse und Verfahren einer souveränen Datenpraxis. Ein Baustein dieser Arbeit ist die Übersicht über Werkzeuge, mit denen Einrichtungen Publikationskosten, insbesondere Article Processing Charges (APCs), erfassen, verwalten und auswerten können.
+
+Der Umgang mit Publikationskosten ist mit vielfältigen Prozessen verbunden. Ein APC-Workflow umfasst das Zusammenspiel von Verlagen, Förderern und Forschungseinrichtungen sowie innerhalb der Einrichtungen die Zusammenarbeit zwischen Bibliotheken und Verwaltung. Entsprechend vielfältig ist die Landschaft der verfügbaren Werkzeuge: Sie reicht von Lösungen für einzelne Einrichtungen bis hin zu Diensten, die den Informationsaustausch und die Zusammenarbeit zwischen den beteiligten Akteuren unterstützen.
+
+Der Umgang mit Publikationskosten wird je nach Einrichtung durch unterschiedliche Informationssysteme unterstützt. Dazu zählen beispielsweise Module oder Funktionen von Bibliotheksmanagementsystemen, Repositorien oder Finanzsystemen. Die Fokusgruppe Informationsbudget stellt fest, dass es bislang kaum Informationssysteme gibt, die sich auf die Erfassung von Publikationskostendaten spezialisiert haben (Fokusgruppe Informationsbudget, 2024). Einrichtungen stehen damit vor der Herausforderung, an bestehende Systeme und Kompetenzen anzuknüpfen und Lösungen an ihre jeweiligen Workflows anzupassen. Mehrere Untersuchungen für den deutschsprachigen Raum beschreiben diese Situation und schlagen zum Teil unterschiedliche Kategorien von APC-Management-Tools vor, etwa aus den Projekten ADoRe-OA (Elsner, 2025), Transform2Open (Schön et al., 2024) und Austrian Transition to Open Access 2 (AT2OA2; Kaier et al., 2024) sowie von der Fokusgruppe Informationsbudget (2024). Der Systemvergleich der Fokusgruppe Informationsbudget (2024) unterscheidet dabei folgende Kategorien:
+
+- Bibliotheksmanagementsysteme (z. B. Alma, FOLIO, Libero),
+- Forschungsinformationssysteme (FIS) und Hochschulbibliographien (z. B. Pure),
+- Repositorien (z. B. EPrints, LibreCat) sowie
+- Haushaltssysteme (z. B. SAP S/4HANA, FSV), die für die Kostenerfassung verwendet werden.
+
+Hinzu kommen Eigenentwicklungen von Einrichtungen wie CODA, ein Projekt der Universitätsbibliothek (UB) Braunschweig (Achilles et al., 2026), oder Output, ein Projekt der Universitätsbibliotheken Magdeburg und Potsdam (Bosse et al., 2025).
+
+Bi
