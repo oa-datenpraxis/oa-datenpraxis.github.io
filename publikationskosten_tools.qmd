@@ -223,8 +223,6 @@ Open Access Key. (n.d.). *About OAK*. <https://openaccesskey.wordpress.com/about
 
 OpenAPC. (2024, 25. September). *New APC data harvested from DESY using the OpenCost format*. <https://openapc.net/general/openapc/2024/09/25/desy>
 
-Schneider, J., & Pampel, H. (2026). Mapping the landscape of Open Access dashboards – A dataset for research and infrastructure development. *Scientific Data*, 13, Artikel 677. <https://doi.org/10.1038/s41597-026-07217-z>
-
 Schön, M., Barbers, I., & Mittermaier, B. (2024). *Publikationskostenmonitoring: Aktueller Stand und Herausforderungen des Monitorings von Publikationskosten an deutschen wissenschaftlichen Einrichtungen*. Zenodo. <https://doi.org/10.5281/zenodo.10810729>
 
 Schön, M., & Mittermaier, B. (2025). *Empfehlungen zur Gestaltung des institutionellen Publikationskostenmonitorings* (Version 1.0). Transform2Open. Zenodo. <https://doi.org/10.5281/zenodo.14748772>
