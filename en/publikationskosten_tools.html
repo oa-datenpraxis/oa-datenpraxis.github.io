@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<link rel="alternate" hreflang="de" href="https://oa-datenpraxis.de/publikationskosten_tools.html" />
+<link rel="alternate" hreflang="en" href="https://oa-datenpraxis.de/en/publikationskosten_tools.en.html" />
+<meta charset="UTF-8">
+<meta name="generator" content="quarto-1.11.9">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>Tools for Managing Publication Costs – OA Datenpraxis</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+<script src="site_libs/quarto-nav/quarto-nav.js"></script><script src="site_libs/quarto-nav/headroom.min.js"></script><script src="site_libs/clipboard/clipboard.min.js"></script><script src="site_libs/quarto-html/quarto.js" type="module"></script><script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script><script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script><script src="site_libs/quarto-html/popper.min.js"></script><script src="site_libs/quarto-html/tippy.umd.min.js"></script><script src="site_libs/quarto-html/anchor.min.js"></script><link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script><link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ac1b8c142400c1d06847ffdce19afaa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script><script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script><link rel="stylesheet" href="styles.css">
+</head>
+<body class="nav-fixed quarto-light">
+<a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top"><nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site"><div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/logo_oa_datenpraxis.png" alt="" class="navbar-logo light-content"><img src="./images/logo_oa_datenpraxis.png" alt="" class="navbar-logo dark-content"></a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">OA Datenpraxis</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+<li class="nav-item"><div class="dropdown" id="languages-links-parent">
+<button class="btn btn-primary dropdown-toggle babelquarto-languages-button" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="languages-button"><i class="bi bi-globe2"></i> EN</button><ul class="dropdown-menu" id="languages-links"><li><a class="dropdown-item" href="https://oa-datenpraxis.de/publikationskosten_tools.html" id="language-link-de">DE</a></li></ul>
+</div></li>
+<li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about-the-project" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About the Project</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about-the-project">
+<li>
+    <a class="dropdown-item" href="./partners.html">
+ <span class="dropdown-text">Project Partner</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./arbeitspakete.html">
+ <span class="dropdown-text">Work Packages</span></a>
+  </li>  
+    </ul>
+</li>
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-events" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Events</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-events">
+<li>
+    <a class="dropdown-item" href="./events.html">
+ <span class="dropdown-text">Upcoming Events</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./archive.html">
+ <span class="dropdown-text">Archive</span></a>
+  </li>  
+    </ul>
+</li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">
+<li>
+    <a class="dropdown-item" href="./dashboard_uebersicht.html">
+ <span class="dropdown-text">Open Access Dashboards</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./notebooks.html">
+ <span class="dropdown-text">Notebooks</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./publikationskosten_tools.html">
+ <span class="dropdown-text">Tools zum Umgang mit Publikationskosten</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./materialsammlung.html">
+ <span class="dropdown-text">Collection of Materials</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./rankings.html">
+ <span class="dropdown-text">Rankings</span></a>
+  </li>  
+    </ul>
+</li>
+</ul>
+</div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://openbiblio.social/@oa_datenpraxis" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-mastodon"></i></a>
+    <a href="mailto:info.oa-datenpraxis@listserv.dfn.de" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-envelope"></i></a>
+    <a href="https://github.com/oa-datenpraxis/oa-datenpraxis.github.io" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav></header><!-- content --><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+<div class="quarto-margin-header"><div class="margin-header-item">
+<p><img src="../images/logo_oa_datenpraxis.png" class="img-fluid"></p>
+</div></div>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">
+<h1 class="title">Tools for Managing Publication Costs</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header><section id="introduction" class="level2"><h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>This text was produced as part of the project “Data Practices to Shape Open Access Transformation – Analysis, Recommendation, Training &amp; Networking” (OA Datenpraxis, project number 528466070), funded by the German Research Foundation (Deutsche Forschungsgemeinschaft, DFG).</p>
+<p>The project supports academic institutions in Germany in shaping the open access transformation (OA transformation) and promotes processes and procedures for sovereign data practices to this end. One component of this work is an overview of tools that institutions can use to record, manage and analyse publication costs, in particular article processing charges (APCs).</p>
+<p>Managing publication costs involves a wide range of processes. An APC workflow comprises the interplay between publishers, funders and research institutions, as well as the collaboration between libraries and administration within institutions. The landscape of available tools is correspondingly diverse. It ranges from solutions for individual institutions to services that support information exchange and collaboration among the stakeholders involved.</p>
+<p>Depending on the institution, the handling of publication costs is supported by different information systems. These include, for example, modules or functions of library management systems, repositories or financial systems. The Fokusgruppe Informationsbudget (information budget focus group) notes that, to date, there are hardly any information systems specialised in recording publication cost data (Fokusgruppe Informationsbudget, 2024). Institutions therefore face the challenge of building on existing systems and expertise and adapting solutions to their respective workflows. Several studies covering the German-speaking countries describe this situation and in some cases propose different categories of APC management tools. These include studies from the projects ADoRe-OA (Elsner, 2025), Transform2Open (Schön et al., 2024) and Austrian Transition to Open Access 2 (AT2OA2; Kaier et al., 2024), as well as from the Fokusgruppe Informationsbudget (2024). The system comparison by the Fokusgruppe Informationsbudget (2024) distinguishes the following categories:</p>
+<ul>
+<li>library management systems (e.g. Alma, FOLIO, Libero),</li>
+<li>current research information systems (CRIS) and institutional bibliographies (e.g. Pure),</li>
+<li>repositories (e.g. EPrints, LibreCat), and</li>
+<li>budget management systems (e.g. SAP S/4HANA, FSV) used for recording costs.</li>
+</ul>
+<p>In addition, there are in-house developments by institutions, such as CODA, a project of Braunschweig University Library (Achilles et al., 2026), or Output, a project of the university libraries of Magdeburg and Potsdam (Bosse et al., 2025).</p>
+<p>As key actors in managing publication costs, libraries often use self-developed solutions based on spreadsheet software (usually Excel), frequently in combination with other systems. In a workshop held by the Transform2Open project with 226 participants, Excel was by far the most frequently mentioned tool. It was mostly combined with financial management systems such as SAP or MACH and library management systems such as Alma, FOLIO or Koha. One reason for this is that data for the DFG “Open Access Publication Funding” programme are submitted in the form of an Excel spreadsheet (Schön et al., 2024).</p>
+<p>To make this diversity visible and to foster exchange between institutions, the OA Datenpraxis project held a webinar on 11 June 2026 on tools for monitoring publication costs in the open access transformation (Bauschmann et al., 2026a, 2026b). Seven presentations showcased tools from three categories:</p>
+<ul>
+<li>
+<strong>Library management systems:</strong> FOLIO (Leipzig University Library) and Alma (University Library Duisburg-Essen),</li>
+<li>
+<strong>Repositories:</strong> DSpace (Mainz University Library), EPrints (Regensburg University Library) and MyCoRe (Deutsches Elektronen-Synchrotron, DESY),</li>
+<li>
+<strong>Dedicated in-house developments:</strong> CODA (Braunschweig University Library) and Output (Magdeburg University Library).</li>
+</ul>
+<p>The following account summarises the key points of these presentations and puts them into context.</p>
+</section><section id="methodology" class="level2"><h2 class="anchored" data-anchor-id="methodology">Methodology</h2>
+<p>This text documents the webinar and situates the tools presented within the broader landscape of tools for managing publication costs. It draws on three types of sources:</p>
+<ol type="1">
+<li>the published presentation slides (Bauschmann et al., 2026a; Deinzer, 2026; Wagner &amp; Stein, 2026),</li>
+<li>the presentations themselves, in the form of the video recording and a transcript based on it (Bauschmann et al., 2026b),</li>
+<li>further information from the websites of the tools and initiatives, as well as from specialist publications and project reports.</li>
+</ol></section><section id="library-management-systems-folio-alma-libero" class="level2"><h2 class="anchored" data-anchor-id="library-management-systems-folio-alma-libero">Library management systems: FOLIO, Alma, Libero</h2>
+<p>This section briefly outlines the library management systems FOLIO, Alma and Libero and their functions for managing publication costs.</p>
+<section id="folio" class="level3"><h3 class="anchored" data-anchor-id="folio">FOLIO</h3>
+<p>FOLIO is a platform-based library management system with a microservice architecture. Its source code is available under an Apache 2.0 licence on the Open Library Foundation’s GitHub instance. Since 2016, development has been driven primarily by EBSCO, Index Data, libraries and library networks, and the Open Library Foundation, i.e. by commercial and non-commercial actors working together (Bauschmann et al., 2026a).</p>
+<p>With FOLIO OA, the system now has an app that supports the workflow for managing publication costs for open access articles. The Open Access app was developed as a sub-project of a grant from the European Regional Development Fund (ERDF) in the Free State of Saxony (05/2019–07/2022) at Leipzig University Library. It was built externally by the company Knowledge Integration (Sheffield, UK), and the first release appeared in January 2023. Requirements are defined by an OA Special Interest Group (SIG). Participants include numerous German libraries, the head office (VZG) of the Common Library Network (GBV), ZBW – Leibniz Information Centre for Economics, Cornell University and Jisc (Bauschmann et al., 2026a).</p>
+<p>In 2023, Leipzig University Library mapped its existing Excel data structures to FOLIO and carried out a test migration. Since 2024, it has processed all centrally funded gold OA journal articles in FOLIO. Since 2025, it has also handled applications to its publication fund for monographs there (Bauschmann et al., 2026a, 2026b).</p>
+<p>Functionally, publication cost management is spread across several apps (Bauschmann et al., 2026a):</p>
+<ul>
+<li>OA agreement properties are stored in the <strong>eManagement app</strong>.</li>
+<li>The <strong>Open Access app</strong> manages people, journals and requests with a referenceable identifier. It also holds publication metadata, publication status, funding bodies, checklists and correspondence to support the workflow. Charges are recorded there as well, including their split across several paying persons or institutions. Basic reporting follows the OpenAPC schema.</li>
+<li>In the <strong>invoice and finance apps</strong>, charges are linked to invoices, invoices are processed and budgets are allocated.</li>
+</ul>
+<p>Further solutions and interfaces are available for more advanced reporting (Bauschmann et al., 2026a).</p>
+<p>The experience report cites several strengths: the open interface architecture, integrated data management for OA, electronic resource management (ERM), print and finance, standardisation and interoperability by design, the potential for automation via APIs, and scalability and multi-user capability. It also names several weaknesses:</p>
+<ul>
+<li>high development hurdles and long development cycles,</li>
+<li>the dominance of commercial service providers, which makes it difficult to attract independent development contributions,</li>
+<li>a complex technology stack with dependence on hosting providers,</li>
+<li>the still pending integration of the OA app into the standard FOLIO release, which hampers its uptake (Bauschmann et al., 2026a).</li>
+</ul>
+<p>Planned developments include deeper integration with invoicing and finance functions, expanded reporting and metadata, and automated data exchange with the Global Open Knowledgebase (GOKb), Crossref and the OA Switchboard (Bauschmann et al., 2026a).</p>
+</section><section id="alma" class="level3"><h3 class="anchored" data-anchor-id="alma">Alma</h3>
+<p>Alma is a commercial, cloud-based library management system from Ex Libris (Clarivate). In North Rhine-Westphalia, Alma was introduced through the GO:AL project. The University Library Duisburg-Essen went live in the first wave in 2021 (Bauschmann et al., 2026a).</p>
+<p>Alma does not offer a separate OA module. Instead, since 2024 the vendor has provided dedicated acquisition types for publication charges, such as “Article Processing Charges (APC) – One-time”. An OA article is created as an order with an associated invoice. Invoice lines (e.g. gold OA fee, submission fee, bank charges) and the faculty are specified via reporting codes. The order is linked to a publisher licence, which also makes it possible to represent transformative agreements. At Duisburg-Essen, articles published under Publish &amp; Read agreements are recorded as orders with a price of €0, without an invoice and with the reporting code “OA Hybrid” (Bauschmann et al., 2026a, 2026b).</p>
+<p>Funding is represented directly by linking orders to funds that are mapped to SAP accounts. This also allows charges to be posted to accounts outside the library, for example when settling costs with the university hospital. The payment process follows the same route as for acquisitions. For reporting, the University Library Duisburg-Essen uses the integrated Alma Analytics solution. Its reports are retrieved and further processed automatically via GitLab pipelines. Among other things, this produces openCost XML data that are delivered to the MyCoRe-based university bibliography (UBO). openCost is a standard for exchanging publication cost data, developed in the DFG project of the same name (Bartlewski et al., 2025). The UBO does not record costs itself; it only displays them (Bauschmann et al., 2026a, 2026b).</p>
+</section><section id="libero" class="level3"><h3 class="anchored" data-anchor-id="libero">Libero</h3>
+<p>Libero is a commercial library management system used in Germany mainly at academic and special libraries. It is now also offered as a cloud solution. Libero was considered in the system comparison by the Fokusgruppe Informationsbudget. In Libero, costs can be assigned during invoice processing and publication charges can be documented per publication, though only within the limits of the bibliographic information available for media (Fokusgruppe Informationsbudget, 2024).</p>
+</section></section><section id="repositories-and-publication-databases-eprints-mycore-dspace" class="level2"><h2 class="anchored" data-anchor-id="repositories-and-publication-databases-eprints-mycore-dspace">Repositories and publication databases: EPrints, MyCoRe, DSpace</h2>
+<p>This section presents the repositories and publication databases EPrints, MyCoRe and DSpace and how they can be used to manage publication costs. These information systems focus on recording publications and making them accessible, but can be extended with further functionality. Developments towards current research information systems (CRIS) can also increasingly be observed.</p>
+<section id="eprints" class="level3"><h3 class="anchored" data-anchor-id="eprints">EPrints</h3>
+<p>Regensburg University Library manages publication charges in its EPrints repository. EPrints consists of core functions that are extended by flavours (e.g. for publications or open educational resources, OER) and plugins (e.g. for ORCID, DataCite, OpenAIRE and openCost). Crucially for cost monitoring, entities such as projects, funders, organisations and agreements can be added through configuration and freely linked via a flexible metadata schema (Deinzer, 2026).</p>
+<p>A new addition is an entity for contracts and agreements to which articles are linked. Among other things, it records the term, invoices, payments, vendor and negotiating party, such as a consortium. Agreements are given an identifier made up of provider, start date, negotiating party and, where applicable, sub-structure (e.g. <code>oc-koala2026tib-1</code>). They are listed in a searchable openCost registry (Deinzer, 2026).</p>
+<p>For reporting, a plugin with predefined, configurable report types is available, supplemented by custom reports based on searches. Examples from the Regensburg repository for 2025 include the distribution of APCs and of articles from DEAL agreements across faculties, as well as analyses of DFG funding. The statistics function shows OA routes, paid articles and charges by discipline and publisher, thus enabling the monitoring of publication expenditure. In addition, articles from projects can be analysed according to whether associated research data are available (Deinzer, 2026).</p>
+<p>The data are provided in the openCost format via the Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH) interface. This open provision of data is justified by the idea of an open budget. It also reflects the aim of applying the DFG Guidelines on the Handling of Research Data and the FAIR principles (Findable, Accessible, Interoperable, Reusable) to the library’s own cost data (Deinzer, 2026).</p>
+</section><section id="mycore" class="level3"><h3 class="anchored" data-anchor-id="mycore">MyCoRe</h3>
+<p>MyCoRe is an open source software framework that institutions can use to run publication databases. The DESY Library is migrating its repository from JOIN2-Invenio to MyCoRe. In JOIN2-Invenio, publication costs are already recorded in a dedicated module and provided in the openCost format via OAI-PMH. This is how the data are delivered to OpenAPC (OpenAPC, 2024). An openCost plugin for MyCoRe is already available on GitHub but is still under development. Once completed, the plugin can be reused by the entire MyCoRe community (Wagner &amp; Stein, 2026).</p>
+<p>One aim of the migration from JOIN2-Invenio to MyCoRe is to expand DESY’s existing publication cost monitoring activities. In this context, the reference implementation of the openCost internal format was realised (Wagner &amp; Stein, 2026). This format extends the exchange schema with internal administrative fields such as processing status, account assignment and payment method. It also introduces contract objects as a new entity. Contracts are referenced via the openCost ID (Wagner &amp; Stein, 2026).</p>
+</section><section id="dspace" class="level3"><h3 class="anchored" data-anchor-id="dspace">DSpace</h3>
+<p>DSpace is internationally widespread open source software for operating repositories. There are currently two variants, DSpace and DSpace-CRIS, which are to be merged in the future. At Mainz University Library, cost data on open access have been recorded since 2022 in the DSpace-based repository Gutenberg Open Science (DSpace 8). However, the data are not recorded there exclusively, but also in FOLIO and Excel. The library’s open access team is responsible and records the data primarily for the DFG “Open Access Publication Funding” programme. Invoice data come from publishers, authors or an internal document management system (Bauschmann et al., 2026a, 2026b).</p>
+<p>Several options are available for monitoring and reporting. One is DSpace’s metadata export function. The other is an OAI interface through which Mainz University Library makes the cost data publicly available in the openCost format (Bauschmann et al., 2026a, 2026b).</p>
+<p>The experience report identifies four challenges: the completeness of the data, their distribution across different systems, their representation in a non-hierarchical data schema, and their reuse. The last point in particular argues for standardised provision via OAI rather than Excel spreadsheets (Bauschmann et al., 2026a, 2026b).</p>
+</section></section><section id="dedicated-in-house-developments" class="level2"><h2 class="anchored" data-anchor-id="dedicated-in-house-developments">Dedicated in-house developments</h2>
+<p>This section presents two in-house developments for managing publication costs: CODA and Output.</p>
+<section id="coda" class="level3"><h3 class="anchored" data-anchor-id="coda">CODA</h3>
+<p>CODA stands for Customizable Open Access Database Application. It is an in-house development of Braunschweig University Library, begun in 2022, with the aim of replacing the Excel spreadsheets used to process OA funding applications. After a period of parallel operation, CODA went into production in June 2023 (Bauschmann et al., 2026a).</p>
+<p>Positive experiences during the pilot phase and exchange with other institutions led to the ADoRe-OA project (Analysis and Development of Reusable OA-Applications). This exchange took place, for example, within TU9, the alliance of leading Universities of Technology in Germany. ADoRe-OA is funded by the Federal Ministry of Research, Technology and Space (BMFTR, formerly BMBF). Among other things, the project plans to turn CODA into an open source project (Bauschmann et al., 2026a; Elsner, 2025).</p>
+<p>Over the course of development, the focus shifted from processing application data to processing publication data. CODA thus enables the exchange of OA publication data with other systems and automated cost reporting. The application is also intended to contribute to establishing a central information budget at TU Braunschweig (Bauschmann et al., 2026a, 2026b).</p>
+<p>To improve data quality, CODA consistently relies on established standards and controlled vocabularies. These include openCost, the vocabularies of the Confederation of Open Access Repositories (COAR) and the DFG subject classification. This reduces the use of free-text fields. CODA already covers parts of the modular reference model for the information budget, in particular “expenditure on publication production” (Bauschmann et al., 2026a; Meistring et al., 2025). Recent extensions include the import of funding requests and invoices, data import via the Digital Object Identifier (DOI), currency conversion and cost splitting, as well as reporting in the openCost schema.</p>
+<p>CODA is not limited to a single institution. In addition to Braunschweig University Library, Erfurt University Library also uses the application in production. Other institutions are in pilot or test phases or have expressed interest (Bauschmann et al., 2026a). CODA is being developed further in the PANDA project (Publication Management And Integration of Data-driven Cost Analysis), which started in April 2026. The project’s goals are:</p>
+<ul>
+<li>to transfer price information from the Publishing Analytics Tracker (PANTER) to CODA,</li>
+<li>to develop a budget control module,</li>
+<li>to work out a viable business model for sustainable further development (Bauschmann et al., 2026a, 2026b).</li>
+</ul></section><section id="output" class="level3"><h3 class="anchored" data-anchor-id="output">Output</h3>
+<p>Output was created in 2020 under the name Output.UP at Potsdam University Library. It was prompted by reporting obligations in the context of OA funding and towards the DFG, which were initially met using Excel spreadsheets. The main aim was to integrate public data sources in order to simplify monitoring and reporting processes (Bauschmann et al., 2026a; Bosse et al., 2025).</p>
+<p>When Output.UP was adopted at Otto von Guericke University (OVGU) Magdeburg (2022/23), the software was developed further. Since then, the differing requirements of institutions have been accommodated through configuration objects and extension points. Output is available as open source software on GitHub (Bauschmann et al., 2026a, 2026b). The system is now used for production data entry at the university libraries of Magdeburg and Potsdam and, since November 2025, at the Technical University of Applied Sciences (TH) Wildau (Bauschmann et al., 2026b).</p>
+<p>The workflow comprises the following steps (Bauschmann et al., 2026a):</p>
+<ol type="1">
+<li>import or manual entry of publication data, including duplicate detection based on DOI and title and normalisation via aliases,</li>
+<li>enrichment of the data from further sources,</li>
+<li>manual verification of affiliations and agreement assignments,</li>
+<li>entry of invoice data.</li>
+</ol>
+<p>Since publication year 2022, Potsdam University Library has recorded around 9,500 publications, 3,600 persons and 30 publishing agreements. Via Output, costs are passed on to more than 550 institutes and cost centres. Reporting for the DFG “Open Access Publication Funding” programme was also generated from Output. At Magdeburg University Library, the subscriptions department is responsible for data maintenance and records about 200 to 300 new publications per month. There, Output forms the basis for the OA report and for recharging costs to the Faculty of Medicine (Bauschmann et al., 2026a, 2026b).</p>
+</section></section><section id="budgeting-and-financial-systems" class="level2"><h2 class="anchored" data-anchor-id="budgeting-and-financial-systems">Budgeting and financial systems</h2>
+<p>Budgeting and financial systems such as SAP are further systems involved in APC processing. Their role varies considerably from institution to institution. In many institutions, financial systems do not as a rule provide the level of data granularity required for monitoring. This often necessitates duplicate data management and recurring data reconciliation (Schön et al., 2024). In addition, many accounting systems lack a dedicated cost category for academic publication costs, so open access costs cannot be identified as such. Schön and Mittermaier (2025) therefore recommend, among other things, setting up a specific general ledger account or a dedicated cost type for academic publication costs and harmonising the terminology used for booking.</p>
+</section><section id="publisher-platforms-and-cross-publisher-services" class="level2"><h2 class="anchored" data-anchor-id="publisher-platforms-and-cross-publisher-services">Publisher platforms and cross-publisher services</h2>
+<p>On the publisher side, dashboards are available for publications with the respective publisher. Examples are the Elsevier Open Access Platform, through which institutions can validate their authors’ APC requests and retrieve reports (Elsevier, 2024), and the Sage Open Access Portal. Each covers only a single publisher’s portfolio, so institutions have to use several interfaces in parallel.</p>
+<p>Among the tools that aim to cover the broader APC workflow across publishers, ChronosHub deserves particular mention. It is a commercial offering from a company founded in 2017 and based in Copenhagen (ChronosHub, n.d.). Since its acquisition in 2023, ChronosHub has been an independently operating subsidiary of the American Chemical Society (ACS), a scientific society that is also active as a scholarly publisher through ACS Publications (NISO, 2023). The platform is aimed equally at institutions, funders and publishers. It seeks to bring together the entire process within institutions as well as between institutions, funders and publishers. Authors can find information on eligible journals and existing agreements and submit APC funding applications. Institutions can approve applications centrally, process or outsource payments, and track the utilisation of their publisher agreements.</p>
+<p>Oable took a similar approach. It was a workflow platform developed by Knowledge Unlatched that enables libraries to manage their OA activities across publishers. Since the acquisition of Knowledge Unlatched in 2021, Oable has belonged to the publisher Wiley (Wiley, 2022). However, Wiley discontinued Oable as of 12 May 2025 and migrated institutions with Wiley transformative agreements to its own Wiley Open Access Dashboard (WOAD) (Wiley, n.d.).</p>
+<p>In the German-speaking countries, the Swiss National Science Foundation (SNSF), for example, uses ChronosHub. It launched a pilot project with the platform in 2021 (Schweizerischer Nationalfonds, 2021). Grantees now submit invoices for articles in fully open access journals directly to the service partner ChronosHub (Schweizerischer Nationalfonds, n.d.). In a survey of eight open access experts at German institutions, six stated that they use dashboards such as Oable or ChronosHub (Schön et al., 2024).</p>
+<p>The OA Switchboard takes a different approach. The non-profit foundation was established in October 2020 by the Open Access Scholarly Publishing Association (OASPA), after OASPA had supported the preparatory work as part of a project (OASPA, 2020). The OA Switchboard does not provide an application for processing. Instead, it acts as an interface through which publishers, research institutions and funders exchange standardised messages about publications, in some cases including cost information. A connection to the OA Switchboard is also envisaged for FOLIO OA in the future (Bauschmann et al., 2026a).</p>
+<p>Furthermore, several attempts to develop a comprehensive APC management tool appear to have failed. OAMetrix, for example, can no longer be found online; the website was not accessible on 26 August 2025. Another example is Open Access Key (OAK), which describes itself as follows:</p>
+<blockquote class="blockquote">
+<p>“Open Access Key, or OAK for short, is a unique, new financial platform to manage, consolidate and process publication fees incurred in Open Access Publishing. It has been designed to reduce your time, effort and expenditure and to connect individual authors to their universities, researcher funders and learned societies.” (Open Access Key, n.d.)</p>
+</blockquote>
+<p>However, the website is no longer accessible, and the last entry in the associated WordPress blog dates from 2012 (access attempts on 26 August 2025).</p>
+</section><section id="cross-cutting-findings" class="level2"><h2 class="anchored" data-anchor-id="cross-cutting-findings">Cross-cutting findings</h2>
+<p>The systems presented in the webinar differ in architecture, licensing model and institutional embedding. However, several themes recur across the presentations.</p>
+<section id="opencost-as-a-shared-exchange-format" class="level3"><h3 class="anchored" data-anchor-id="opencost-as-a-shared-exchange-format">openCost as a shared exchange format</h3>
+<p>Five of the seven systems presented provide or generate cost data in the openCost format: EPrints, DSpace, CODA, MyCoRe and, via GitLab pipelines, Alma. FOLIO OA, by contrast, currently reports in the OpenAPC schema (Bauschmann et al., 2026a; Deinzer, 2026; Wagner &amp; Stein, 2026). According to the presentations, however, Output (e.g. for data import) and FOLIO OA (for defining cost types) already make partial use of openCost (Bauschmann et al., 2026b). The openCost schema has been implemented in, among others, the repositories in Regensburg (EPrints), Bielefeld (LibreCat) and the JOIN² network. It is already used for automated data deliveries to OpenAPC (Bartlewski et al., 2025; OpenAPC, 2024). The Transform2Open project’s recommendations to institutional leadership likewise call for publication costs to be recorded and exchanged in a structured way using the openCost metadata schema (Schön &amp; Mittermaier, 2025).</p>
+</section><section id="reporting-obligations-as-a-driver" class="level3"><h3 class="anchored" data-anchor-id="reporting-obligations-as-a-driver">Reporting obligations as a driver</h3>
+<p>Reporting obligations have had a major influence on the development of the tools, in particular the reporting on the use of funds in the DFG “Open Access Publication Funding” programme (Bauschmann et al., 2026a; Deinzer, 2026; Wagner &amp; Stein, 2026).</p>
+</section><section id="representing-agreements" class="level3"><h3 class="anchored" data-anchor-id="representing-agreements">Representing agreements</h3>
+<p>Linking publications to agreements is central, but information systems handle it in different ways. The openCost ID is intended to make agreements referenceable across systems (Bauschmann et al., 2026a; Deinzer, 2026; Wagner &amp; Stein, 2026).</p>
+</section><section id="manual-effort-and-distributed-data" class="level3"><h3 class="anchored" data-anchor-id="manual-effort-and-distributed-data">Manual effort and distributed data</h3>
+<p>Several presentations identify the high manual effort and the distribution of data across multiple systems as key challenges. This concerns the completeness of cost data, the manual verification of publications, integration with the library system, and staffing requirements (Bauschmann et al., 2026a; Deinzer, 2026). This is consistent with the problem areas that Schön et al. (2024) identified at German institutions: incomplete cost data, unclear responsibilities, distributed data collection, breaks in data flows and missing interfaces.</p>
+</section><section id="sustainability-and-governance" class="level3"><h3 class="anchored" data-anchor-id="sustainability-and-governance">Sustainability and governance</h3>
+<p>In many cases, the question of long-term stewardship of the information systems remains open. FOLIO faces the task of establishing viable maintenance concepts for community developments. For CODA, a sustainable business model is to be developed in the PANDA project. For EPrints, strengthening the repository community is seen as a prerequisite for sustainable solutions (Bauschmann et al., 2026a; Deinzer, 2026).</p>
+</section><section id="link-to-the-information-budget" class="level3"><h3 class="anchored" data-anchor-id="link-to-the-information-budget">Link to the information budget</h3>
+<p>Several information systems offer points of connection to an information budget. CODA covers parts of the reference model developed by Transform2Open, and Alma records publication costs in the same process as acquisitions (Bauschmann et al., 2026a; Meistring et al., 2025).</p>
+</section></section><section id="conclusion" class="level2"><h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>The landscape of information systems for managing publication costs is characterised by extensions of existing systems. Institutions assemble their tool chains individually from budgeting systems, library management systems, repositories, in-house developments and Excel spreadsheets. No standard solution used by a majority has emerged so far (Schön et al., 2024).</p>
+<p>The examples presented in the OA Datenpraxis webinar show that different starting points can lead to viable solutions: the library management system, the repository or the dedicated in-house development. Reusing the data beyond the individual institution depends on standardised formats and interfaces, in particular openCost via OAI-PMH, as well as on a consistent representation of agreements.</p>
+<p>For institutions wishing to develop their tool landscape further, Schön and Mittermaier (2025) make three recommendations. Institutions should assess existing systems such as repositories, research information systems or library management systems for their suitability for monitoring. They should build or adapt their own monitoring tools. And they should aim for a fully digital information flow from the submission of a publication through to reporting.</p>
+<p>Challenges remain: high manual effort, fragmentation of data across multiple systems, and open questions regarding the sustainable funding and governance of the tools.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Disclosure
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Claude (Anthropic, model Claude Opus 5.5) was used in preparing this document to analyse the documentation of the workshop and the documents derived from it. It was used to speed up the writing process. The AI serves solely as a supporting tool. After using this tool, the authors reviewed the content and revised it where necessary. The authors have checked, validated and verified all AI-generated content for accuracy. Claude (Anthropic, model Claude Opus 5.5) was used to translate the German version into English.</p>
+</div>
+</div>
+</section><section id="references" class="level2"><h2 class="anchored" data-anchor-id="references">References</h2>
+<div class="references-list">
+<p>Achilles, L., Marcus, S., &amp; Elsner, C. (2026). CODA – Eine datenbankbasierte Webanwendung zur Verwaltung von Open-Access-Publikationsdaten. <em>o-bib. Das offene Bibliotheksjournal</em>, 13(1), 1–9. <a href="https://doi.org/10.5282/o-bib/6257" class="uri">https://doi.org/10.5282/o-bib/6257</a></p>
+<p>Bartlewski, J., Broschinski, C., Deinzer, G., Lang, C., Pieper, D., Schweighofer, B., Sippl, C., Stein, L.-M., Wagner, A., &amp; Weisheit, S. (2025). <em>Cost for research – how cost data of research can be included in open metadata to be reused and evaluated</em> (arXiv:2506.18517). arXiv. <a href="https://doi.org/10.48550/arXiv.2506.18517" class="uri">https://doi.org/10.48550/arXiv.2506.18517</a></p>
+<p>Bauschmann, M., Achilles, L., Spielberg, E., Babic, L., Bosse, S., Deinzer, G., &amp; Wagner, A. (2026a, June 22). <em>OA Datenpraxis Webinar „Tools zum Monitoring von Publikationskosten in der Open-Access-Transformation”</em> [Presentation slides]. Zenodo. <a href="https://doi.org/10.5281/zenodo.20795894" class="uri">https://doi.org/10.5281/zenodo.20795894</a></p>
+<p>Bauschmann, M., Achilles, L., Spielberg, E., Babic, L., Bosse, S., Deinzer, G., &amp; Wagner, A. (2026b). <em>OA Datenpraxis Webinar „Tools zum Monitoring von Publikationskosten in der Open-Access-Transformation”</em> [Video]. Schneider, J. et al.; TIB AV-Portal. <a href="https://doi.org/10.5446/73613" class="uri">https://doi.org/10.5446/73613</a></p>
+<p>Bosse, S., Höhnow, T., Matthes, A., &amp; Stadler, H. (2025). Publikations- und Kosten-Monitoring in einem Software-Tool: Werkstattbericht zu einem Projekt der Universitätsbibliotheken Magdeburg und Potsdam. <em>Bibliotheksdienst</em>, 59(2), 126–137. <a href="https://doi.org/10.1515/bd-2025-0021" class="uri">https://doi.org/10.1515/bd-2025-0021</a></p>
+<p>ChronosHub. (n.d.). <em>About us</em>. Retrieved November 7, 2026, from <a href="https://chronoshub.io/about-us/" class="uri">https://chronoshub.io/about-us/</a></p>
+<p>Deinzer, G. (2026, June 11). <em>OA Datenpraxis Webinar: Tools zum Monitoring von Publikationskosten in der Open-Access-Transformation: EPrints</em> [Presentation slides]. Universität Regensburg. <a href="https://doi.org/10.5283/epub.79676" class="uri">https://doi.org/10.5283/epub.79676</a></p>
+<p>Elsevier. (2024, December 15). <em>What is the Elsevier Open Access Platform (EOAP)?</em> <a href="https://www.elsevier.support/admin-tool/answer/what-is-the-elsevier-open-access-platform" class="uri">https://www.elsevier.support/admin-tool/answer/what-is-the-elsevier-open-access-platform</a></p>
+<p>Elsner, C. (2025). <em>Projekt ADoRe-OA: Auswertung der Umfrage zur Ermittlung von Bedarfen zur Be- und Verarbeitung publikationsbezogener Daten im Rahmen von Open-Access-Förderungen</em>. Technische Universität Braunschweig. <a href="https://doi.org/10.24355/dbbs.084-202503121521-0" class="uri">https://doi.org/10.24355/dbbs.084-202503121521-0</a></p>
+<p>Fokusgruppe Informationsbudget. (2024). <em>Erfassung von Publikationskostendaten – ein Systemvergleich</em> (Stand: 30.05.2024). Zenodo. <a href="https://doi.org/10.5281/zenodo.12073382" class="uri">https://doi.org/10.5281/zenodo.12073382</a></p>
+<p>Kaier, C., Leitner, E., &amp; Stummvoll, M. (2024). <em>Bericht zur Umfrage „Publikationskosten-Monitoring in Österreich 2024”</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.13150803" class="uri">https://doi.org/10.5281/zenodo.13150803</a></p>
+<p>Meistring, M., Ferguson, L. M., Pampel, H., &amp; Vleugel, M. (2025). <em>Modulares Referenzmodell für das Informationsbudget</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.13828013" class="uri">https://doi.org/10.5281/zenodo.13828013</a></p>
+<p>NISO. (2023, September). <em>ChronosHub becomes subsidiary division of ACS</em>. <a href="https://www.niso.org/niso-io/2023/09/chronoshub-becomes-subsidiary-division-acs" class="uri">https://www.niso.org/niso-io/2023/09/chronoshub-becomes-subsidiary-division-acs</a></p>
+<p>OASPA. (2020). <em>OASPA founds new organisation with future-proof governance and funding structure for the OA Switchboard</em>. <a href="https://oaspa.org/oaspa-founds-new-organisation-with-future-proof-governance-and-funding-structure-for-the-oa-switchboard/" class="uri">https://oaspa.org/oaspa-founds-new-organisation-with-future-proof-governance-and-funding-structure-for-the-oa-switchboard/</a></p>
+<p>Open Access Key. (n.d.). <em>About OAK</em>. <a href="https://openaccesskey.wordpress.com/about/" class="uri">https://openaccesskey.wordpress.com/about/</a></p>
+<p>OpenAPC. (2024, September 25). <em>New APC data harvested from DESY using the OpenCost format</em>. <a href="https://openapc.net/general/openapc/2024/09/25/desy" class="uri">https://openapc.net/general/openapc/2024/09/25/desy</a></p>
+<p>Schön, M., Barbers, I., &amp; Mittermaier, B. (2024). <em>Publikationskostenmonitoring: Aktueller Stand und Herausforderungen des Monitorings von Publikationskosten an deutschen wissenschaftlichen Einrichtungen</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.10810729" class="uri">https://doi.org/10.5281/zenodo.10810729</a></p>
+<p>Schön, M., &amp; Mittermaier, B. (2025). <em>Empfehlungen zur Gestaltung des institutionellen Publikationskostenmonitorings</em> (Version 1.0). Transform2Open. Zenodo. <a href="https://doi.org/10.5281/zenodo.14748772" class="uri">https://doi.org/10.5281/zenodo.14748772</a></p>
+<p>Schweizerischer Nationalfonds. (2021, June 15). <em>Open Access: simple and efficient publishing with ChronosHub</em>. <a href="https://oa100.snf.ch/en/news-en/open-access-simple-and-efficient-publishing-with-chronoshub" class="uri">https://oa100.snf.ch/en/news-en/open-access-simple-and-efficient-publishing-with-chronoshub</a></p>
+<p>Schweizerischer Nationalfonds. (n.d.). <em>Open access article publications</em>. <a href="https://snf.ch/en/ozKDc97zu0ZBwCfJ/funding/open-access-article-publications" class="uri">https://snf.ch/en/ozKDc97zu0ZBwCfJ/funding/open-access-article-publications</a></p>
+<p>Wagner, A., &amp; Stein, L.-M. (2026, June 11). <em>MyCoRe: Referenzimplementation des openCost Internformats</em> [Presentation slides]. Deutsches Elektronen-Synchrotron DESY. <a href="https://doi.org/10.3204/PUBDB-2026-01774" class="uri">https://doi.org/10.3204/PUBDB-2026-01774</a></p>
+<p>Wiley. (n.d.). <em>Oable: Open access management made easy</em>. <a href="https://web.archive.org/web/20251210231840/https://oable.org/" class="uri">https://web.archive.org/web/20251210231840/https://oable.org/</a></p>
+<p>Wiley. (2022, July 6). <em>Wiley rolls out open access solution Oable to first 34 customers</em>. <a href="https://newsroom.wiley.com/press-releases/press-release-details/2022/Wiley-Rolls-Out-Open-Access-Solution-Oable-to-First-34-Customers/default.aspx" class="uri">https://newsroom.wiley.com/press-releases/press-release-details/2022/Wiley-Rolls-Out-Open-Access-Solution-Oable-to-First-34-Customers/default.aspx</a></p>
+</div>
+
+
+</section><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/oa-datenpraxis\.de\/en");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script><script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer"><div class="nav-footer">
+    <div class="nav-footer-left">
+       
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+<li class="nav-item">
+    <a class="nav-link" href="./impressum.html">
+<p><a href="https://www.hu-berlin.de/de/hu/impressum">Legal Notice</a></p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./datenschutz.html">
+<p>Privacy Statement</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://creativecommons.org/licenses/by/4.0/deed.en">
+<p><iconify-icon role="img" inline="" icon="bxl:creative-commons" style="font-size: 1.5em;" aria-label="Icon creative-commons from bxl Iconify.design set." title="Icon creative-commons from bxl Iconify.design set."></iconify-icon><iconify-icon role="img" inline="" icon="humbleicons:creative-commons-by" style="font-size: 1.5em;" aria-label="Icon creative-commons-by from humbleicons Iconify.design set." title="Icon creative-commons-by from humbleicons Iconify.design set."></iconify-icon></p>
+</a>
+  </li>  
+    <li class="nav-item">
+ Except where otherwise noted, content on this site is licensed under a Creative Commons Attribution 4.0 International license.
+  </li>  
+</ul>
+</div>
+    <div class="nav-footer-right">
+       
+    </div>
+  </div>
+</footer>
+</body>
+</html>
