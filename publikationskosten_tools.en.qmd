@@ -18,7 +18,7 @@ author:
         url: https://os.helmholtz.de/
 lang: en
 bibliography: publikationskosten/publikationskosten.bib
-csl: apa.csl
+csl: publikationskosten/apa-publikationskosten.csl
 link-citations: true
 ---
 
